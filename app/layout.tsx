@@ -14,9 +14,15 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://cicispizzamenus.com"),
+
   title: "Cicis Pizza Menu with Prices, Buffet & Deals",
+
   description:
     "Explore the Cicis Pizza menu with prices, including pizza, pasta, wings, desserts, buffet options and special deals. Prices may vary by location.",
+
+  verification: {
+    google: "Di3e7OjPEXXsJkmT_Err5qSX7XJkWRVDe8q7Dso3D4I",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
