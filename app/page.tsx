@@ -123,9 +123,9 @@ export default function Home() {
           Explore Cicis Pizza Menu
         </h2>
 
-        <p className="mt-3 text-center text-gray-600">
-          Browse menu categories and food items.
-        </p>
+        <p className="mt-2 text-center text-sm text-gray-500">
+  Published: December 25, 2026
+</p>
 
         {menuCategories.map((category) => (
 
